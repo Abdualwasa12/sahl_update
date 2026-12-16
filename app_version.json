@@ -1,27 +1,29 @@
 {
   "schema_version": 1,
   "android": {
-    "latest_version": "4.2.3",
-    "latest_build": 9,
-    "min_supported_build": 9,
+    "latest_version": "4.5.0",
+    "latest_build": 14,
+    "min_supported_build": 14,
     "emergency_lock_without_play_check": false,
     "release_title": "تحديث جديد لسهل المحاسبي",
     "release_notes": [
-      "إضافة أسعار الصرف الاستشارية والسندات ثنائية العملة",
-      "تحسينات في الأداء والتقارير المالية"
+      "رفع الدقة المحاسبية في التقارير المالية وقائمة الأرباح والخسائر",
+      "تحسين كبير في سرعة واستجابة محركات التحليلات والتقارير",
+      "تعزيز حماية نظام الاشتراكات والتراخيص ودعم التهيئة السريعة للدولة والعملة الافتراضية"
     ],
-    "force_reason": "يتضمن هذا التحديث إصلاحات مهمة لضمان دقة حساباتك واستقرار التطبيق."
+    "force_reason": "يتضمن هذا التحديث تحسينات جوهرية لدقة حساباتك وأمان واستقرار التطبيق."
   },
   "windows": {
-    "latest_version": "4.2.3",
-    "latest_build": 9,
-    "min_supported_build": 9,
+    "latest_version": "4.5.0",
+    "latest_build": 14,
+    "min_supported_build": 13,
     "emergency_lock_without_play_check": false,
     "release_title": "تحديث جديد لسهل المحاسبي",
     "release_notes": [
-      "إضافة أسعار الصرف الاستشارية والسندات ثنائية العملة"
+      "رفع الدقة المحاسبية في التقارير المالية وقائمة الأرباح والخسائر",
+      "تحسين كبير في سرعة واستجابة محركات التحليلات والتقارير",
+      "تعزيز حماية نظام الاشتراكات والتراخيص ودعم التهيئة السريعة للدولة والعملة الافتراضية"
     ],
     "download_url": "https://github.com/Abdualwasa12/sahl_update/releases/latest"
   }
 }
-
