@@ -1,0 +1,26 @@
+{
+    "schema_version": 1,
+    "updated_at": "2026-12-17T06:30:00Z",
+    "working_hours": "السبت - الخميس: 8 صباحاً - 9 مساءً",
+    "notice": "نسعد بخدمتكم في أي وقت",
+    "contacts": [
+        {
+            "id": "sales_primary",
+            "title": "المبيعات والتفعيل",
+            "subtitle": "لتفعيل الاشتراكات والاستفسار عن الباقات",
+            "phone": "+967781864260",
+            "whatsapp": true,
+            "call": true,
+            "is_primary": true
+        },
+        {
+            "id": "tech_support",
+            "title": "الدعم الفني المباشر",
+            "subtitle": "للمساعدة في استخدام التطبيق وتلقي استفساراتكم ومقترحاتكم",
+            "phone": "+967771320227",
+            "whatsapp": true,
+            "call": false,
+            "is_primary": false
+        }
+    ]
+}
