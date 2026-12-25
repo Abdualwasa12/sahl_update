@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "android": {
-    "latest_version": "4.5.0",
-    "latest_build": 14,
+    "latest_version": "4.5.1",
+    "latest_build": 15,
     "min_supported_build": 14,
     "emergency_lock_without_play_check": false,
     "release_title": "تحديث جديد لسهل المحاسبي",
@@ -16,8 +16,8 @@
     "force_reason": "يتضمن هذا التحديث مميزات جديدة وتحسينات شاملة لتسهيل عملك وتسريع تجربة الاستخدام."
   },
   "windows": {
-    "latest_version": "4.5.0",
-    "latest_build": 14,
+    "latest_version": "4.5.1",
+    "latest_build": 15,
     "min_supported_build": 13,
     "emergency_lock_without_play_check": false,
     "release_title": "تحديث جديد لسهل المحاسبي",
@@ -29,5 +29,52 @@
       "تأكيد الحفظ قبل الخروج مع تنبيهات الأسماء المكررة وسلاسة بالتنقل"
     ],
     "download_url": "https://github.com/Abdualwasa12/sahl_update/releases/latest"
+  },
+  "subscription": {
+    "default": {
+      "currency": "USD",
+      "currency_symbol": "$",
+      "note": null,
+      "plans": {
+        "semi_annual": {
+          "title": "اشتراك نصف سنوي",
+          "price": 14,
+          "billing_period": "6 أشهر",
+          "badge": null
+        },
+        "annual": {
+          "title": "اشتراك سنوي",
+          "price": 25,
+          "billing_period": "سنة كاملة",
+          "badge": "الأوفر"
+        }
+      }
+    },
+    "regions": [
+      {
+        "id": "YE",
+        "countries": ["YE"],
+        "currencies": ["YER"],
+        "currency": "YER",
+        "currency_symbol": "ريال عملة قديم",
+        "note": "الأسعار بالريال اليمني (عملة قديم).",
+        "plans": {
+          "semi_annual": {
+            "title": "اشتراك نصف سنوي",
+            "price": 7000,
+            "display_price": "7 ألف",
+            "billing_period": "6 أشهر",
+            "badge": null
+          },
+          "annual": {
+            "title": "اشتراك سنوي",
+            "price": 12000,
+            "display_price": "12 ألف",
+            "billing_period": "سنة كاملة",
+            "badge": "الأوفر"
+          }
+        }
+      }
+    ]
   }
 }
