@@ -28,7 +28,7 @@
     ],
     "download_url": "https://github.com/Abdualwasa12/sahl_update/releases/latest"
   },
-  "_subscription_paused": {
+  "subscription": {
     "default": {
       "currency": "USD",
       "currency_symbol": "$",
